@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MakanApa? - Masak Lebih Mudah</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <img src="../makanapalogofull.png" alt="MakanApa? Logo" class="logo-img">
+            </a>
+            
+            <!-- Mobile Menu Toggle -->
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#resep-cerdas">Resep Cerdas</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#cta" class="btn btn-orange">Mulai Sekarang</a>
+                <a href="#cta" class="user-icon"><i class="fa-solid fa-user"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero container" id="home">
+        <div class="hero-content">
+            <h1>Bahan Ada,<br><span class="highlight">Bingung Masak</span> Apa?</h1>
+            <p>Kelola stok bahan makananmu, temukan resep yang sesuai, dan kurangi makanan terbuang bersama MakanApa. Cocok untuk anak kos hingga dapur keluarga.</p>
+            <div class="hero-buttons">
+                <a href="#features" class="btn btn-orange">Jelajahi Fitur <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#how-it-works" class="btn btn-green-outline"><i class="fa-regular fa-circle-play"></i> Lihat Cara Kerja</a>
+            </div>
+            <div class="stats-container">
+                <div class="stat-box">
+                    <div class="stat-icon green"><i class="fa-solid fa-box-open"></i></div>
+                    <div class="stat-text">
+                        <h4>12.000+</h4>
+                        <p>Bahan Terselamatkan</p>
+                    </div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon orange"><i class="fa-solid fa-star"></i></div>
+                    <div class="stat-text">
+                        <h4>4.9 / 5.0</h4>
+                        <p>Mahasiswa & Ibu Kost</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Kulkas penuh makanan sehat">
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features container" id="features">
+        <div class="section-header">
+            <span class="section-subtitle">Fitur Utama</span>
+            <h2 class="section-title">Masak Lebih Mudah, Bahan Nggak Terbuang</h2>
+            <p class="section-desc">Tiga pilar pintar MakanApa yang dirancang khusus untuk memandu kamu memasak lezat tanpa beban belanja berlebih.</p>
+        </div>
+
+        <!-- Feature 1 -->
+        <div class="feature-row">
+            <div class="feature-text">
+                <h3>Stok Terkola, Bahan Nggak Terbuang</h3>
+                <p>Catat bahan makanan yang kamu punya, pantau tanggal kedaluwarsa secara visual, dan tandai bahan yang perlu segera diolah sebelum terbuang percuma.</p>
+                <div class="feature-alert">
+                    <i class="fa-solid fa-bell"></i> Notifikasi otomatis saat bahan mendekati masa kedaluwarsa
+                </div>
+            </div>
+            <div class="app-mockup">
+                <div class="mockup-header">
+                    <div class="mockup-title">
+                        <i class="fa-solid fa-boxes-stacked" style="color: var(--primary-green);"></i> Kulkas & Dapur Saya <span class="mockup-badge">4 item</span>
+                    </div>
+                    <button class="btn btn-green btn-small" onclick="alert('Fitur Tambah Bahan akan segera hadir!')">+ Tambah Bahan</button>
+                </div>
+                <div class="inventory-list">
+                    <div class="inventory-item">
+                        <div class="inv-left">
+                            <div class="inv-icon orange-light"><i class="fa-solid fa-carrot"></i></div>
+                            <div class="inv-details">
+                                <h4>Wortel Organik</h4>
+                                <p>500 gr • Leman Sayur</p>
+                            </div>
+                        </div>
+                        <div class="inv-right">
+                            <p>Kedaluwarsa<br>5 Hari</p>
+                            <span class="badge-status badge-fresh">Fresh</span>
+                        </div>
+                    </div>
+                    <div class="inventory-item status-warning">
+                        <div class="inv-left">
+                            <div class="inv-icon orange-light"><i class="fa-solid fa-drumstick-bite"></i></div>
+                            <div class="inv-details">
+                                <h4>Dada Ayam Fillet</h4>
+                                <p>250 gr • Chiller Atas</p>
+                            </div>
+                        </div>
+                        <div class="inv-right">
+                            <p style="color: #EA580C; font-weight: 500;">Prioritas Masak<br>Besok!</p>
+                            <span class="badge-status badge-warning">Use Soon</span>
+                        </div>
+                    </div>
+                    <div class="inventory-item">
+                        <div class="inv-left">
+                            <div class="inv-icon green-light"><i class="fa-solid fa-cow"></i></div>
+                            <div class="inv-details">
+                                <h4>Susu UHT Full Cream</h4>
+                                <p>1 Kotak (950ml)</p>
+                            </div>
+                        </div>
+                        <div class="inv-right">
+                            <p>Kedaluwarsa<br>2 Hari</p>
+                            <span class="badge-status badge-warning">Use Soon</span>
+                        </div>
+                    </div>
+                    <div class="inventory-item">
+                        <div class="inv-left">
+                            <div class="inv-icon red-light"><i class="fa-solid fa-bread-slice"></i></div>
+                            <div class="inv-details">
+                                <h4>Roti Tawar Gandum</h4>
+                                <p>2 Lembar • Meja Dapur</p>
+                            </div>
+                        </div>
+                        <div class="inv-right">
+                            <p style="color: #DC2626;">Telah Lewat<br>Kemarin</p>
+                            <span class="badge-status badge-danger">Expired</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-row reverse" id="resep-cerdas">
+            <div class="feature-text">
+                <h3>Bahan Ada, Tinggal Cari Resepnya aja!</h3>
+                <p>Temukan rekomendasi masakan lezat yang dipersonalisasi berdasarkan bahan yang kamu miliki di dapur, mendahulukan bahan yang perlu segera diolah, serta menyesuaikan batasan waktu memasakmu.</p>
+                <p class="highlight-text-orange">Rekomendasi resep cerdas otomatis terupdate setiap hari</p>
+            </div>
+            <div class="app-mockup">
+                <div class="recipe-tabs">
+                    <div class="recipe-tab active">Semua</div>
+                    <div class="recipe-tab">Cepat (<20 mnt)</div>
+                    <div class="recipe-tab">Ramah Anak Kos</div>
+                    <div class="recipe-tab">Rendah Kalori</div>
+                </div>
+                <div class="recipe-grid">
+                    <div class="recipe-card">
+                        <div class="recipe-img recipe-img-1">
+                            <div class="rating-badge"><i class="fa-solid fa-star"></i> 4.8</div>
+                        </div>
+                        <div class="recipe-info">
+                            <span class="use-soon-tag">Pakai 3 bahan Use Soon</span>
+                            <h4>Sup Sayur Ayam Hangat</h4>
+                            <p>Menggunakan dada ayam fillet & sisa wortel segar.</p>
+                            <div class="recipe-footer">
+                                <span><i class="fa-regular fa-clock"></i> 18 mnt</span>
+                                <a href="#resep-cerdas" onclick="alert('Membuka detail resep Sup Sayur Ayam Hangat...')">Lihat Resep <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="recipe-card">
+                        <div class="recipe-img recipe-img-2">
+                            <div class="rating-badge"><i class="fa-solid fa-star"></i> 4.9</div>
+                        </div>
+                        <div class="recipe-info">
+                            <span class="use-soon-tag">Pakai 2 bahan Use Soon</span>
+                            <h4>Tumis Brokoli Saus Tiram</h4>
+                            <p>Solusi cepat anak kos dengan modal bumbu sederhana.</p>
+                            <div class="recipe-footer">
+                                <span><i class="fa-regular fa-clock"></i> 12 mnt</span>
+                                <a href="#resep-cerdas" onclick="alert('Membuka detail resep Tumis Brokoli Saus Tiram...')">Lihat Resep <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-row">
+            <div class="feature-text">
+                <h3>Masak Gampang, Nutrisi Tetap Terjaga</h3>
+                <p>Ikuti langkah memasak ringkas dengan estimasi waktu terukur, panduan porsi fleksibel, dan urutan nilai gizi lengkap dari setiap menu favoritmu.</p>
+                <p class="highlight-text-green">Takaran gizi terverifikasi panduan gizi seimbang</p>
+            </div>
+            <div class="app-mockup">
+                <div class="guide-header">
+                    <div>
+                        <h4>PANDUAN MEMASAK</h4>
+                        <h3>Tumis Brokoli Wortel Saus Tiram</h3>
+                    </div>
+                    <div class="guide-meta">
+                        <span>Estimasi: 15 menit</span> • <span>2 Porsi</span>
+                    </div>
+                </div>
+                <div class="nutrition-grid">
+                    <div class="nutrition-box">
+                        <h3>180</h3>
+                        <p>kkal Kalori</p>
+                    </div>
+                    <div class="nutrition-box">
+                        <h3>6g</h3>
+                        <p>Protein</p>
+                    </div>
+                    <div class="nutrition-box">
+                        <h3>14g</h3>
+                        <p>Karbohidrat</p>
+                    </div>
+                    <div class="nutrition-box">
+                        <h3>4g</h3>
+                        <p>Lemak Sehat</p>
+                    </div>
+                </div>
+                <div class="steps-list">
+                    <div class="step-item">
+                        <div class="step-num">1</div>
+                        <div class="step-text">Cuci bersih brokoli dan wortel, lalu potong menyorang sesuai selera.</div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-num">2</div>
+                        <div class="step-text">Tumis 2 siung bawang putih cincang hingga harum dengan sedikit minyak kelapa.</div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-num">3</div>
+                        <div class="step-text">Masukkan sayuran, beri 1 sdm saus tiram dan 30 ml air. Masak 5 menit hingga renyah gurih.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Cara Kerja</span>
+                <h2 class="section-title">Stok Bahan Jadi Menu Masakan</h2>
+                <p class="section-desc">3 langkah sederhana untuk hemat uang belanja, jaga kebersihan kulkas, dan stop buang makanan berharga.</p>
+            </div>
+            
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="bg-number">01</div>
+                    <div class="step-card-icon"><i class="fa-solid fa-clipboard-list"></i></div>
+                    <h3>Catat Bahanmu</h3>
+                    <p>Masukkan bahan yang tersedia di dapurmu secara manual atau scan struk belanja mingguan dengan sekali sentuh.</p>
+                    <div class="step-card-footer">Selesai dalam 30 detik</div>
+                </div>
+                <div class="step-card">
+                    <div class="bg-number">02</div>
+                    <div class="step-card-icon" style="color: var(--primary-orange);"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    <h3>Pilih Resep Cerdas</h3>
+                    <p>Sistem otomatis memilihkan resep lezat yang mengutamakan bahan berkategori Use Soon agar tidak membusuk.</p>
+                    <div class="step-card-footer">Rekomendasi tanpa mikir</div>
+                </div>
+                <div class="step-card">
+                    <div class="bg-number">03</div>
+                    <div class="step-card-icon"><i class="fa-solid fa-utensils"></i></div>
+                    <h3>Mulai Memasak</h3>
+                    <p>Siapkan masakan lezat dan bergizi dengan mengikuti instruksi langkah demi langkah yang ramah pemula.</p>
+                    <div class="step-card-footer">Zero food waste tercapai!</div>
+                </div>
+            </div>
+
+            <!-- CTA Banner -->
+            <div class="cta-banner" id="cta">
+                <div class="cta-text">
+                    <h2>Siap Selamatkan Isi Kulkasmu Hari Ini?</h2>
+                    <p>Bergabung bersama ribuan mahasiswa dan keluarga cerdas yang telah memangkas pengeluaran makanan hingga 40%.</p>
+                </div>
+                <div class="cta-actions">
+                    <a href="#home" class="btn btn-orange">Mulai Tanpa Unduh</a>
+                    <a href="#home" class="btn btn-outline-white">Kembali ke Atas</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <img src="../makanapalogofull.png" alt="MakanApa? Logo" class="logo-img">
+                    </a>
+                    <p>Masak Lebih Cerdas, Kurangi Food Waste.</p>
+                    <p>Solusi ramah kantong dan ramah bumi untuk anak kos hingga pengelola dapur rumah tangga modern.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#resep-cerdas">Resep Cerdas</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links green-action">
+                    <h4>Aksi Hijau</h4>
+                    <p>Mari selamatkan bahan makanan berharga di kulkasmu hari ini sebelum terbuang percuma.</p>
+                    <a href="#cta"><i class="fa-solid fa-leaf"></i> Gerakan Sadar Pangan Bersama</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 MakanApa? Hak Cipta Dilindungi.</p>
+                <div class="footer-bottom-links">
+                    <a href="#home">Kebijakan Privasi</a>
+                    <a href="#home">Syarat & Ketentuan</a>
+                    <a href="#home">Hubungi Kami</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- External JS -->
+    <script src="script.js"></script>
+</body>
+</html>
