@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stok Bahan - MakanApa?</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" href="assets/logo-icon.png?v=2" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/base.css?v=2">
+    <link rel="stylesheet" href="css/app.css?v=2">
+</head>
+<body class="app-body" data-page="stok">
+    <div class="app">
+        <aside class="sidebar" id="sidebar"></aside>
+
+        <div class="main">
+            <header class="topbar" id="topbar"></header>
+
+            <main>
+                <div class="page-head">
+                    <div>
+                        <h1>Stok Bahan</h1>
+                        <p>Kelola persediaan bahan makanan di dapur dan kulkasmu agar tidak terbuang sia-sia.</p>
+                    </div>
+                    <div class="head-actions">
+                        <button class="btn btn-orange" id="addBtn"><i class="fa-solid fa-plus"></i> Tambah Bahan <span class="count-badge" id="addCount">0</span></button>
+                    </div>
+                </div>
+
+                <section class="stats" aria-label="Ringkasan stok">
+                    <article class="stat-card green">
+                        <div class="stat-top"><span>Total Bahan Terdata</span><span class="stat-ico"><i class="fa-solid fa-box-archive"></i></span></div>
+                        <div class="stat-num"><b id="sTotal">0</b><span>Item</span></div>
+                        <div class="stat-foot"><span class="tag g"><i class="fa-solid fa-circle-check"></i> <span id="sPrime">0</span>% Kondisi Prima</span><span>Pantry &amp; Kulkas</span></div>
+                    </article>
+                    <article class="stat-card orange">
+                        <div class="stat-top o"><span>Use Soon (Prioritas)</span><span class="stat-ico o"><i class="fa-solid fa-stopwatch"></i></span></div>
+                        <div class="stat-num"><b id="sSoon">0</b><span>Bahan Masak</span></div>
+                        <div class="stat-foot"><span class="tag o"><i class="fa-solid fa-fire"></i> Perlu diolah segera!</span><span id="sSoonDays"></span></div>
+                    </article>
+                    <article class="stat-card red">
+                        <div class="stat-top r"><span>Bahan Kedaluwarsa</span><span class="stat-ico r"><i class="fa-solid fa-trash-can"></i></span></div>
+                        <div class="stat-num"><b id="sExp">0</b><span>Bahan</span></div>
+                        <div class="stat-foot"><span class="tag r">Perlu Dibuang / Kompos</span><span id="sWaste"></span></div>
+                    </article>
+                </section>
+
+                <div class="filters">
+                    <div class="seg" id="statusTabs" role="tablist" aria-label="Filter status"></div>
+                    <div class="zones" id="zoneChips" aria-label="Filter lokasi"></div>
+                </div>
+
+                <section class="panel" id="listPanel">
+                    <div class="panel-head">
+                        <div class="panel-title">
+                            <span class="ico"><i class="fa-solid fa-list-ul"></i></span>
+                            <div><h2>Daftar Bahan Makanan</h2><p id="listSub">Diurutkan berdasarkan prioritas kedaluwarsa terdekat</p></div>
+                        </div>
+                        <div class="panel-tools">
+                            <select class="sort-select" id="sortSel" aria-label="Urutkan">
+                                <option value="exp">Kedaluwarsa Terdekat</option>
+                                <option value="name">Nama A–Z</option>
+                                <option value="new">Terbaru Ditambah</option>
+                            </select>
+                            <button class="tool-btn" id="densityBtn" title="Tampilan ringkas" aria-label="Tampilan ringkas" aria-pressed="false"><i class="fa-solid fa-sliders"></i></button>
+                        </div>
+                    </div>
+                    <div id="invList"></div>
+                </section>
+
+                <section class="banner" id="banner" hidden>
+                    <span class="b-ico"><i class="fa-solid fa-kitchen-set"></i></span>
+                    <div class="b-text">
+                        <h3 id="bannerTitle"></h3>
+                        <p id="bannerSub"></p>
+                    </div>
+                    <a href="resep.html" class="btn btn-brown">Cari Resep dari Bahan Ini <i class="fa-solid fa-arrow-right"></i></a>
+                </section>
+
+                <section class="bottom">
+                    <article class="panel tips-card">
+                        <h3>Trik Simpan Bahan Pekan Ini</h3>
+                        <div class="tips-img">
+                            <img src="https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?auto=format&fit=crop&w=900&q=80" alt="Wadah bahan makanan tertata rapi" loading="lazy" onerror="this.remove()">
+                            <p>Bungkus pangkal bayam dengan tisu dapur agar segar hingga 5 hari.</p>
+                        </div>
+                        <a href="#" class="link-more" id="tipsLink">Lihat 12 Tips ›</a>
+                    </article>
+                    <article class="panel donut-card">
+                        <div class="donut-head"><h3>Stok Dapur</h3><button class="icon-btn" id="donutRefresh" aria-label="Segarkan"><i class="fa-solid fa-rotate"></i></button></div>
+                        <div class="donut-body">
+                            <div class="donut" aria-hidden="true">
+                                <svg width="130" height="130" viewBox="0 0 130 130">
+                                    <circle cx="65" cy="65" r="52" fill="none" stroke="#F3F4F6" stroke-width="14"></circle>
+                                    <g id="donutSegs" fill="none" stroke-width="14"></g>
+                                </svg>
+                                <div class="mid"><b id="dPct">0%</b><span>Layak Olah</span></div>
+                            </div>
+                            <div class="legend" id="legend"></div>
+                        </div>
+                        <div class="donut-note"><i class="fa-solid fa-circle-check"></i> <span id="dNote"></span></div>
+                    </article>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <script src="js/common.js?v=2"></script>
+    <script src="js/recipes.js?v=2"></script>
+    <script src="js/shell.js?v=2"></script>
+    <script src="js/dashboard.js?v=2"></script>
+</body>
+</html>

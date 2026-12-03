@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekomendasi Resep - MakanApa?</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" href="assets/logo-icon.png?v=2" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/base.css?v=2">
+    <link rel="stylesheet" href="css/app.css?v=2">
+</head>
+<body class="app-body" data-page="resep">
+    <div class="app">
+        <aside class="sidebar" id="sidebar"></aside>
+
+        <div class="main">
+            <header class="topbar" id="topbar"></header>
+
+            <main>
+                <div class="page-head">
+                    <div>
+                        <h1>Rekomendasi Resep</h1>
+                        <p>Berdasarkan bahan yang kamu punya di kulkas &amp; dapur.</p>
+                    </div>
+                    <div class="head-actions">
+                        <button class="btn btn-pref" id="prefBtn"><i class="fa-solid fa-sliders"></i> Atur Preferensi Rasa</button>
+                        <button class="btn btn-green" id="refreshBtn"><i class="fa-solid fa-rotate" id="refreshIcon"></i> Refresh Resep</button>
+                    </div>
+                </div>
+
+                <section class="panel pick-panel" aria-label="Pilih bahan utama">
+                    <div class="pick-head">
+                        <h3><i class="fa-solid fa-wand-magic-sparkles"></i> Pilih bahan utama yang ingin dimasak:</h3>
+                        <span class="pick-badge" id="pickBadge"></span>
+                    </div>
+                    <div class="chips" id="chips"></div>
+                    <div class="pick-foot">
+                        <span id="saveNote"></span>
+                        <button id="resetPick">Reset Semua Pilihan</button>
+                    </div>
+                </section>
+
+                <div class="filter-pills" id="filterPills" role="group" aria-label="Filter resep"></div>
+
+                <section class="r-grid" id="grid" aria-live="polite"></section>
+
+                <section class="promo">
+                    <span class="b-ico"><i class="fa-regular fa-clock"></i></span>
+                    <div class="b-text">
+                        <h3>Punya bahan lain yang belum tercatat?</h3>
+                        <p>Foto isi kulkasmu sekarang atau ketik manual untuk dapat variasi resep yang lebih kaya.</p>
+                    </div>
+                    <div class="acts">
+                        <button class="btn btn-white" id="quickAdd">Tambah Cepat</button>
+                        <button class="btn btn-orange" id="scanBtn">Pindai Kulkas</button>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <script src="js/common.js?v=2"></script>
+    <script src="js/recipes.js?v=2"></script>
+    <script src="js/shell.js?v=2"></script>
+    <script src="js/resep.js?v=2"></script>
+</body>
+</html>
