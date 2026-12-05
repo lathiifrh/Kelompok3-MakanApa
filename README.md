@@ -1,6 +1,6 @@
 # MakanApa?
 
-Situs statis (HTML/CSS/JS), tanpa build step. Data (akun, stok, resep tersimpan) disimpan di localStorage browser.
+Situs statis (HTML/CSS/JS), tanpa build step. Data (akun, stok, resep tersimpan).
 
 ## Halaman
 - `index.html` landing page
